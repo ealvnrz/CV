@@ -50,10 +50,12 @@
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{journaltitle}{International Statistical Review}
-      \field{note}{forthcoming}
       \field{title}{Weibull random fields for spatially dependent positive data: an application to mining haul roads}
       \field{year}{2026}
       \true{nocite}
+      \verb{doi}
+      \verb 10.1111/insr.70050
+      \endverb
     \endentry
     \entry{ArayaPlazaAlvarado2026SPL}{article}{}{}
       \name{author}{3}{}{%
