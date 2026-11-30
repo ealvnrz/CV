@@ -88,13 +88,12 @@
       \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
+      \field{eid}{110803}
       \field{journaltitle}{Statistics \& Probability Letters}
       \field{title}{Drift parameter estimation for the noisy {Ornstein-Uhlenbeck} process driven by a {Rosenblatt} process}
       \field{volume}{237}
       \field{year}{2026}
       \true{nocite}
-      \field{pages}{110803}
-      \range{pages}{1}
       \verb{doi}
       \verb 10.1016/j.spl.2026.110803
       \endverb
@@ -130,8 +129,9 @@
       \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
+      \field{eid}{49}
       \field{journaltitle}{Statistical Papers}
-      \field{number}{49}
+      \field{number}{3}
       \field{title}{Drift parameter identification for the {Ornstein-Uhlenbeck} process driven by {Ornstein-Uhlenbeck} with small {General Gaussian} noise}
       \field{volume}{67}
       \field{year}{2026}
@@ -219,6 +219,7 @@
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{abstract}{The Gaussian copula is a powerful tool that has been widely used to model spatial and/or temporal correlated data with arbitrary marginal distributions. However, this kind of model can potentially be too restrictive since it expresses a reflection symmetric dependence. In this paper, we propose a new spatial copula model that makes it possible to obtain random fields with arbitrary marginal distributions with a type of dependence that can be reflection symmetric or not. Particularly, we propose a new random field with uniform marginal distributions that can be viewed as a spatial generalization of the classical Clayton copula model. It is obtained through a power transformation of a specific instance of a beta random field which in turn is obtained using a transformation of two independent Gamma random fields. For the proposed random field, we study the second-order properties and we provide analytic expressions for the bivariate distribution and its correlation. Finally, in the reflection symmetric case, we study the associated geometrical properties. As an application of the proposed model we focus on spatial modeling of data with bounded support. Specifically, we focus on spatial regression models with marginal distribution of the beta type. In a simulation study, we investigate the use of the weighted pairwise composite likelihood method for the estimation of this model. Finally, the effectiveness of our methodology is illustrated by analyzing point-referenced vegetation index data using the Gaussian copula as benchmark. Our developments have been implemented in an open-source package for the R statistical environment.}
+      \field{eid}{105277}
       \field{issn}{0047-259X}
       \field{journaltitle}{Journal of Multivariate Analysis}
       \field{note}{Copula Modeling from Abe Sklar to the present day}
@@ -226,10 +227,8 @@
       \field{volume}{201}
       \field{year}{2024}
       \true{nocite}
-      \field{pages}{105277}
-      \range{pages}{1}
       \verb{doi}
-      \verb https://doi.org/10.1016/j.jmva.2023.105277
+      \verb 10.1016/j.jmva.2023.105277
       \endverb
       \keyw{Archimedean Copula,Beta random fields,Composite likelihood,Reflection Asymmetry}
     \endentry
@@ -302,16 +301,17 @@
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{abstract}{Risk factors associated with tooth loss have been studied; however, the current status of the epidemiological profiles and the impact of the pandemic on the oral health of the elderly is still unknown. This study aims to determine the experience of caries and tooth loss among elderly Chilean citizens in five regions and to identify the risk factors associated with tooth loss. The sample includes 135 participants over 60 years old assessed during COVID-19 lockdown. Sociodemographic variables such as education and RSH (Social Registry of Households) were obtained through a teledentistry platform called TEGO. The history of chronic diseases such as diabetes, obesity, depression and dental caries reported by DMFT index scores were incorporated. The statistical analysis included Adjusted Odds Ratios (ORs) to assess risk factors associated with the lack of functional dentition. Multivariate hypothesis testing was used to compare the mean equality of DMFT and its components between regions (p-value {<} 0.05). Individuals with RSH ≤ 40\% were at higher risk of having no functional dentition with OR 4.56 (95\% CI: 1.71, 12.17). The only mean difference between regions was the filled tooth component. Tooth loss was associated with multidimensional lower income, where the elderly belonging to the 40\% most vulnerable population had a higher prevalence of non-functional dentition. This study highlights the importance of implementing a National Oral Health Policy that focuses on oral health promotion and minimally invasive dentistry for the most vulnerable population.}
+      \field{day}{9}
+      \field{eid}{3001}
       \field{issn}{1660-4601}
       \field{journaltitle}{International Journal of Environmental Research and Public Health}
-      \field{month}{1}
+      \field{month}{2}
       \field{number}{4}
       \field{title}{Tooth {Loss} and {Caries} {Experience} of {Elderly} {Chileans} in the {Context} of the {COVID}-19 {Pandemic} in {Five} {Regions} of {Chile}}
       \field{volume}{20}
       \field{year}{2023}
+      \field{dateera}{ce}
       \true{nocite}
-      \field{pages}{3001}
-      \range{pages}{1}
       \verb{doi}
       \verb 10.3390/ijerph20043001
       \endverb
@@ -320,6 +320,88 @@
       \endverb
       \keyw{tooth loss,caries experience,edentulism,elderly}
     \endentry
+    \entry{Stehlik2022}{article}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{10}{}{%
+        {{hash=9c7c67507ae80a20ae3f5296d60a5e08}{%
+           family={Stehlík},
+           familyi={S\bibinitperiod},
+           given={M},
+           giveni={M\bibinitperiod}}}%
+        {{hash=c64c6c79cd5ed0ca2641fce8a6d163ee}{%
+           family={Kisel'ák},
+           familyi={K\bibinitperiod},
+           given={J},
+           giveni={J\bibinitperiod}}}%
+        {{hash=c316c680e1426fab0670a71689b046e1}{%
+           family={Dinamarca},
+           familyi={D\bibinitperiod},
+           given={A},
+           giveni={A\bibinitperiod}}}%
+        {{hash=df93c7a7db4e61f26a3a47acfe2a325b}{%
+           family={Alvarado},
+           familyi={A\bibinitperiod},
+           given={E},
+           giveni={E\bibinitperiod}}}%
+        {{hash=d66647fb4c28e2b8b31ad3c074c306fc}{%
+           family={Plaza},
+           familyi={P\bibinitperiod},
+           given={F},
+           giveni={F\bibinitperiod}}}%
+        {{hash=8ef9290216f17eb8d4caaa2f4cbd145c}{%
+           family={Medina},
+           familyi={M\bibinitperiod},
+           given={FA},
+           giveni={F\bibinitperiod}}}%
+        {{hash=ffe958bf4a57d64ec43847efb9ccad3b}{%
+           family={Stehlíková},
+           familyi={S\bibinitperiod},
+           given={S},
+           giveni={S\bibinitperiod}}}%
+        {{hash=2bb824978fdfa42c8f07137a228f5e63}{%
+           family={Marek},
+           familyi={M\bibinitperiod},
+           given={J},
+           giveni={J\bibinitperiod}}}%
+        {{hash=385b57201cf9d9591adfa47918b23824}{%
+           family={Venegas},
+           familyi={V\bibinitperiod},
+           given={B},
+           giveni={B\bibinitperiod}}}%
+        {{hash=0ca1a0627c160e9cfaa78791c4cac5bd}{%
+           family={Gajdoš},
+           familyi={G\bibinitperiod},
+           given={A},
+           giveni={A\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Taylor \& Francis}%
+      }
+      \strng{namehash}{3c27e997c72cb6d409ce208ca1e95a0b}
+      \strng{fullhash}{3c27e997c72cb6d409ce208ca1e95a0b}
+      \strng{fullhashraw}{3c27e997c72cb6d409ce208ca1e95a0b}
+      \strng{bibnamehash}{3c27e997c72cb6d409ce208ca1e95a0b}
+      \strng{authorbibnamehash}{3c27e997c72cb6d409ce208ca1e95a0b}
+      \strng{authornamehash}{3c27e997c72cb6d409ce208ca1e95a0b}
+      \strng{authorfullhash}{3c27e997c72cb6d409ce208ca1e95a0b}
+      \strng{authorfullhashraw}{3c27e997c72cb6d409ce208ca1e95a0b}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Stochastic Analysis and Applications}
+      \field{number}{3}
+      \field{title}{REDACS: Regional emergency-driven adaptive cluster sampling for effective COVID-19 management}
+      \field{volume}{41}
+      \field{year}{2023}
+      \true{nocite}
+      \field{pages}{474\bibrangedash 508}
+      \range{pages}{35}
+      \verb{doi}
+      \verb 10.1080/07362994.2022.2033126
+      \endverb
+    \endentry
     \entry{Beltran2022a}{article}{}{}
       \name{author}{5}{}{%
         {{hash=1e363993b53405e1c511a49c4925ba45}{%
@@ -327,11 +409,11 @@
            familyi={B\bibinitperiod},
            given={Víctor},
            giveni={V\bibinitperiod}}}%
-        {{hash=29af61a7f3dbb94508a8da9bc45e8fd9}{%
-           family={Mardones},
-           familyi={M\bibinitperiod},
-           given={Pablo\bibnamedelima Acuña},
-           giveni={P\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
+        {{hash=a5df0ab2f3e0ba1c92a1794bf544104d}{%
+           family={Acuña-Mardones},
+           familyi={A\bibinithyphendelim M\bibinitperiod},
+           given={Pablo},
+           giveni={P\bibinitperiod}}}%
         {{hash=f65a9b0979a4f63d878fa9583ca55863}{%
            family={Díaz},
            familyi={D\bibinitperiod},
@@ -353,20 +435,20 @@
       \list{publisher}{1}{%
         {Universidad de Concepción}%
       }
-      \strng{namehash}{dafc568555c273b7ed8ccdc7c57fdb07}
-      \strng{fullhash}{dafc568555c273b7ed8ccdc7c57fdb07}
-      \strng{fullhashraw}{dafc568555c273b7ed8ccdc7c57fdb07}
-      \strng{bibnamehash}{dafc568555c273b7ed8ccdc7c57fdb07}
-      \strng{authorbibnamehash}{dafc568555c273b7ed8ccdc7c57fdb07}
-      \strng{authornamehash}{dafc568555c273b7ed8ccdc7c57fdb07}
-      \strng{authorfullhash}{dafc568555c273b7ed8ccdc7c57fdb07}
-      \strng{authorfullhashraw}{dafc568555c273b7ed8ccdc7c57fdb07}
+      \strng{namehash}{d76f1ba54641614bd28a40cd2b75e05c}
+      \strng{fullhash}{d76f1ba54641614bd28a40cd2b75e05c}
+      \strng{fullhashraw}{d76f1ba54641614bd28a40cd2b75e05c}
+      \strng{bibnamehash}{d76f1ba54641614bd28a40cd2b75e05c}
+      \strng{authorbibnamehash}{d76f1ba54641614bd28a40cd2b75e05c}
+      \strng{authornamehash}{d76f1ba54641614bd28a40cd2b75e05c}
+      \strng{authorfullhash}{d76f1ba54641614bd28a40cd2b75e05c}
+      \strng{authorfullhashraw}{d76f1ba54641614bd28a40cd2b75e05c}
       \field{sortinit}{2}
       \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{journaltitle}{Journal of Oral Research}
-      \field{number}{1}
+      \field{number}{S-1}
       \field{title}{TEGO: A new concept of teledentistry for the elderly through a web platform and mobile app in the context of the covid-19 pandemic.}
       \field{year}{2022}
       \true{nocite}
@@ -441,7 +523,9 @@
       \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
+      \field{eid}{6889285}
       \field{journaltitle}{BioMed Research International}
+      \field{number}{1}
       \field{title}{Implementation of a Teledentistry Platform for Dental Emergencies for the Elderly in the Context of the COVID-19 Pandemic in Chile}
       \field{volume}{2022}
       \field{year}{2022}
@@ -491,6 +575,7 @@
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{journaltitle}{Journal of Oral Research}
+      \field{number}{S-1}
       \field{title}{Teledentistry protocol for the elderly in the context of the COVID-19 pandemic through a web platform/mobile app: approach from the general dentist.}
       \field{year}{2022}
       \true{nocite}
@@ -498,86 +583,6 @@
       \range{pages}{8}
       \verb{doi}
       \verb 10.17126/joralres.2022.026
-      \endverb
-    \endentry
-    \entry{Stehlik2022}{article}{}{}
-      \true{moreauthor}
-      \true{morelabelname}
-      \name{author}{10}{}{%
-        {{hash=9c7c67507ae80a20ae3f5296d60a5e08}{%
-           family={Stehlík},
-           familyi={S\bibinitperiod},
-           given={M},
-           giveni={M\bibinitperiod}}}%
-        {{hash=c64c6c79cd5ed0ca2641fce8a6d163ee}{%
-           family={Kisel'ák},
-           familyi={K\bibinitperiod},
-           given={J},
-           giveni={J\bibinitperiod}}}%
-        {{hash=c316c680e1426fab0670a71689b046e1}{%
-           family={Dinamarca},
-           familyi={D\bibinitperiod},
-           given={A},
-           giveni={A\bibinitperiod}}}%
-        {{hash=df93c7a7db4e61f26a3a47acfe2a325b}{%
-           family={Alvarado},
-           familyi={A\bibinitperiod},
-           given={E},
-           giveni={E\bibinitperiod}}}%
-        {{hash=d66647fb4c28e2b8b31ad3c074c306fc}{%
-           family={Plaza},
-           familyi={P\bibinitperiod},
-           given={F},
-           giveni={F\bibinitperiod}}}%
-        {{hash=8ef9290216f17eb8d4caaa2f4cbd145c}{%
-           family={Medina},
-           familyi={M\bibinitperiod},
-           given={FA},
-           giveni={F\bibinitperiod}}}%
-        {{hash=ffe958bf4a57d64ec43847efb9ccad3b}{%
-           family={Stehlíková},
-           familyi={S\bibinitperiod},
-           given={S},
-           giveni={S\bibinitperiod}}}%
-        {{hash=2bb824978fdfa42c8f07137a228f5e63}{%
-           family={Marek},
-           familyi={M\bibinitperiod},
-           given={J},
-           giveni={J\bibinitperiod}}}%
-        {{hash=385b57201cf9d9591adfa47918b23824}{%
-           family={Venegas},
-           familyi={V\bibinitperiod},
-           given={B},
-           giveni={B\bibinitperiod}}}%
-        {{hash=0ca1a0627c160e9cfaa78791c4cac5bd}{%
-           family={Gajdoš},
-           familyi={G\bibinitperiod},
-           given={A},
-           giveni={A\bibinitperiod}}}%
-      }
-      \list{publisher}{1}{%
-        {Taylor \& Francis}%
-      }
-      \strng{namehash}{3c27e997c72cb6d409ce208ca1e95a0b}
-      \strng{fullhash}{3c27e997c72cb6d409ce208ca1e95a0b}
-      \strng{fullhashraw}{3c27e997c72cb6d409ce208ca1e95a0b}
-      \strng{bibnamehash}{3c27e997c72cb6d409ce208ca1e95a0b}
-      \strng{authorbibnamehash}{3c27e997c72cb6d409ce208ca1e95a0b}
-      \strng{authornamehash}{3c27e997c72cb6d409ce208ca1e95a0b}
-      \strng{authorfullhash}{3c27e997c72cb6d409ce208ca1e95a0b}
-      \strng{authorfullhashraw}{3c27e997c72cb6d409ce208ca1e95a0b}
-      \field{sortinit}{2}
-      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{journaltitle}{Stochastic Analysis and Applications}
-      \field{title}{REDACS: Regional emergency-driven adaptive cluster sampling for effective COVID-19 management}
-      \field{year}{2022}
-      \true{nocite}
-      \field{pages}{1\bibrangedash 35}
-      \range{pages}{35}
-      \verb{doi}
-      \verb 10.1080/07362994.2022.2033126
       \endverb
     \endentry
   \enddatalist

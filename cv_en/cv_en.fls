@@ -1,8 +1,8 @@
-PWD c:/Users/ealva/Documents/GitHub/CV/cv_en
+PWD C:/Users/ealva/Documents/GitHub/CV/cv_en
 INPUT c:/texlive/2025/texmf.cnf
 INPUT c:/texlive/2025/texmf-dist/web2c/texmf.cnf
 INPUT c:/texlive/2025/texmf-var/web2c/pdftex/pdflatex.fmt
-INPUT c:/Users/ealva/Documents/GitHub/CV/cv_en/cv_en.tex
+INPUT cv_en.tex
 OUTPUT cv_en.log
 INPUT c:/texlive/2025/texmf-dist/tex/latex/moderncv/moderncv.cls
 INPUT c:/texlive/2025/texmf-dist/tex/latex/moderncv/moderncv.cls
